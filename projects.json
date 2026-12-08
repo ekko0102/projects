@@ -43,6 +43,43 @@
           "updated": "2026-11-24",
           "url": "",
           "offline_note": "尚無線上版"
+        },
+        {
+          "id": "pdf2md",
+          "name": "pdf2md 論文轉 Markdown",
+          "desc": "上傳論文 PDF，轉成 Markdown（含公式、表格、圖片）；可一次多份、打包下載，附給 AI agent 看的 TASK.md。",
+          "status": "🔄 可用",
+          "state": "進行中",
+          "next": "用正式網址補驗多份上傳轉檔",
+          "updated": "2026-12-08",
+          "url": "https://pdf2md.jieyue.app",
+          "kind": "backend",
+          "ping": "C:/Program Files/Git/",
+          "offline_note": "目前離線（需老闆電腦開著）"
+        },
+        {
+          "id": "scribe",
+          "name": "SCRIBE 寫引",
+          "desc": "EFL 英文寫作導師（學生入口）。",
+          "status": "🔄 雛型可操作",
+          "state": "進行中",
+          "updated": "2026-12-08",
+          "url": "https://scribe.jieyue.app",
+          "kind": "backend",
+          "ping": "C:/Program Files/Git/",
+          "offline_note": "目前離線（需老闆電腦開著）"
+        },
+        {
+          "id": "skin",
+          "name": "貓咪影片套皮預覽",
+          "desc": "把小貓影片換成不同花色的預覽頁（可逐格檢查）。",
+          "status": "🔄 實驗中",
+          "state": "進行中",
+          "updated": "2026-12-08",
+          "url": "https://skin.jieyue.app",
+          "kind": "backend",
+          "ping": "C:/Program Files/Git/",
+          "offline_note": "目前離線（需老闆電腦開著）"
         }
       ]
     }
