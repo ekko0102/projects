@@ -50,7 +50,7 @@
           "desc": "上傳論文 PDF，轉成 Markdown（含公式、表格、圖片）；可一次多份、打包下載，附給 AI agent 看的 TASK.md。",
           "status": "🔄 可用",
           "state": "進行中",
-          "next": "用正式網址補驗多份上傳轉檔",
+          "next": "等股東決定：網頁自訂指令、會員登入／寄信、非會員限額",
           "updated": "2026-12-08",
           "url": "https://pdf2md.jieyue.app",
           "kind": "backend",
