@@ -90,7 +90,8 @@
           "next": "老闆填 OpenAI key 後實測語音；看過方向再交先進工程部",
           "updated": "2026-12-10",
           "url": "https://stemvr.jieyue.app",
-          "kind": "backend"
+          "kind": "backend",
+          "ping": "/__alive"
         }
       ]
     }
