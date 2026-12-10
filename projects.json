@@ -80,6 +80,17 @@
           "kind": "backend",
           "ping": "/",
           "offline_note": "目前離線（需老闆電腦開著）"
+        },
+        {
+          "id": "stemvr",
+          "name": "STEM-VR 學習導師（語音／教師頁 demo）",
+          "desc": "學生用語音或打字跟 AI 導師學電路（第1、2章），積木式可抽換，含降級；教師頁看紀錄",
+          "status": "🔄 demo",
+          "state": "進行中",
+          "next": "老闆填 OpenAI key 後實測語音；看過方向再交先進工程部",
+          "updated": "2026-12-10",
+          "url": "https://stemvr.jieyue.app",
+          "kind": "backend"
         }
       ]
     }
